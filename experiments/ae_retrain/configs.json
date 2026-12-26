@@ -1,0 +1,166 @@
+{
+ "ranges": {
+  "lambda_visit": [
+   2.0,
+   12.0
+  ],
+  "lambda_slot": [
+   0.2,
+   4.0
+  ],
+  "lambda_capacity": [
+   0.05,
+   3.0
+  ],
+  "dist_scale": [
+   5e-05,
+   0.001
+  ]
+ },
+ "table": [
+  {
+   "id": "base_new_best",
+   "cfg": {
+    "lambda_visit": 1.5,
+    "lambda_slot": 0.3,
+    "lambda_capacity": 0.1,
+    "dist_scale": 0.0003
+   }
+  },
+  {
+   "id": "base_aggressive",
+   "cfg": {
+    "lambda_visit": 2.0,
+    "lambda_slot": 0.5,
+    "lambda_capacity": 0.15,
+    "dist_scale": 0.0002
+   }
+  },
+  {
+   "id": "base_balanced",
+   "cfg": {
+    "lambda_visit": 4.0,
+    "lambda_slot": 1.0,
+    "lambda_capacity": 0.3,
+    "dist_scale": 0.0001
+   }
+  },
+  {
+   "id": "lhs_00",
+   "cfg": {
+    "lambda_visit": 8.880615562173958,
+    "lambda_slot": 3.4745912184903447,
+    "lambda_capacity": 0.12371376007919911,
+    "dist_scale": 0.0008790091104240805
+   }
+  },
+  {
+   "id": "lhs_01",
+   "cfg": {
+    "lambda_visit": 2.6357820327021746,
+    "lambda_slot": 1.641585184318303,
+    "lambda_capacity": 2.23023884478664,
+    "dist_scale": 7.844836864782134e-05
+   }
+  },
+  {
+   "id": "lhs_02",
+   "cfg": {
+    "lambda_visit": 5.906862193652024,
+    "lambda_slot": 0.5936806789624443,
+    "lambda_capacity": 0.3678151209875682,
+    "dist_scale": 0.00017758052877884264
+   }
+  },
+  {
+   "id": "lhs_03",
+   "cfg": {
+    "lambda_visit": 3.4871570571475075,
+    "lambda_slot": 0.8996683337361092,
+    "lambda_capacity": 0.6512868105198074,
+    "dist_scale": 0.0001100941516251681
+   }
+  },
+  {
+   "id": "lhs_04",
+   "cfg": {
+    "lambda_visit": 4.405492837548606,
+    "lambda_slot": 1.078036280296333,
+    "lambda_capacity": 0.5224369321567116,
+    "dist_scale": 0.0005778735193435251
+   }
+  },
+  {
+   "id": "lhs_05",
+   "cfg": {
+    "lambda_visit": 10.711192255426424,
+    "lambda_slot": 1.4134676328412294,
+    "lambda_capacity": 0.08803853206068468,
+    "dist_scale": 6.288665528613238e-05
+   }
+  },
+  {
+   "id": "lhs_06",
+   "cfg": {
+    "lambda_visit": 2.252672083457265,
+    "lambda_slot": 0.38923126211297854,
+    "lambda_capacity": 0.2596699966584362,
+    "dist_scale": 0.00039316368827286115
+   }
+  },
+  {
+   "id": "lhs_07",
+   "cfg": {
+    "lambda_visit": 3.2584722916612416,
+    "lambda_slot": 0.4951605575052812,
+    "lambda_capacity": 0.17914677094439893,
+    "dist_scale": 0.00022155744614144466
+   }
+  },
+  {
+   "id": "lhs_08",
+   "cfg": {
+    "lambda_visit": 4.765591555818037,
+    "lambda_slot": 0.6874387605961773,
+    "lambda_capacity": 0.9667913227333101,
+    "dist_scale": 0.0007510596989709494
+   }
+  },
+  {
+   "id": "lhs_09",
+   "cfg": {
+    "lambda_visit": 7.329109568898901,
+    "lambda_slot": 0.22815409144161714,
+    "lambda_capacity": 0.13691952587785775,
+    "dist_scale": 8.890171638415605e-05
+   }
+  },
+  {
+   "id": "lhs_10",
+   "cfg": {
+    "lambda_visit": 9.144518059783357,
+    "lambda_slot": 0.2712199721648274,
+    "lambda_capacity": 1.6442687541044503,
+    "dist_scale": 0.00028346390850264043
+   }
+  },
+  {
+   "id": "lhs_11",
+   "cfg": {
+    "lambda_visit": 6.128181588029851,
+    "lambda_slot": 2.297732090383072,
+    "lambda_capacity": 1.400093451911651,
+    "dist_scale": 0.00015063564601038756
+   }
+  },
+  {
+   "id": "lhs_12",
+   "cfg": {
+    "lambda_visit": 2.51785014447731,
+    "lambda_slot": 2.7272153074721484,
+    "lambda_capacity": 0.05493206431715028,
+    "dist_scale": 0.00043770500894374254
+   }
+  }
+ ]
+}

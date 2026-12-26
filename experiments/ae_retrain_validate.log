@@ -1,0 +1,140 @@
+keys found: AMPLIFY_AE_TOKEN, SQBM_TOKEN
+validate: 96 jobs, 0 already done
+  N=10 #0   gnn_ae       lv=8.83 ls=4.00 lc=0.11 ds=6.6e-04  gap=+9.3%
+  N=10 #0   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+8.6%
+  N=15 #0   gnn_ae       lv=2.14 ls=2.73 lc=0.05 ds=4.7e-04  gap=+28.0%
+  N=15 #0   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+25.1%
+  N=20 #0   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+25.0%
+  N=20 #0   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+23.1%
+  N=10 #1   gnn_ae       lv=6.40 ls=2.84 lc=1.77 ds=1.7e-04  gap=+12.1%
+  N=10 #1   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+13.6%
+  N=15 #1   gnn_ae       lv=8.32 ls=2.14 lc=0.16 ds=1.0e-03  gap=+15.0%
+  N=15 #1   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+17.0%
+  N=20 #1   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+32.0%
+  N=20 #1   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+28.4%
+  N=10 #2   gnn_ae       lv=2.05 ls=2.01 lc=3.00 ds=8.5e-05  gap=+12.7%
+  N=10 #2   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+6.9%
+  N=15 #2   gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=+24.6%
+  N=15 #2   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+22.7%
+  N=20 #2   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+26.2%
+  N=20 #2   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+29.8%
+  N=10 #3   gnn_ae       lv=6.40 ls=2.84 lc=1.77 ds=1.7e-04  gap=+8.8%
+  N=10 #3   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+16.9%
+  N=15 #3   gnn_ae       lv=2.14 ls=2.73 lc=0.05 ds=4.7e-04  gap=+8.8%
+  N=15 #3   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+18.7%
+  N=20 #3   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+40.6%
+  N=20 #3   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+23.5%
+  N=10 #4   gnn_ae       lv=2.14 ls=2.73 lc=0.05 ds=4.7e-04  gap=+0.4%
+  N=10 #4   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+0.0%
+  N=15 #4   gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=+12.6%
+  N=15 #4   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+14.3%
+  N=20 #4   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+41.0%
+  N=20 #4   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+30.6%
+  N=10 #5   gnn_ae       lv=7.25 ls=2.73 lc=1.38 ds=1.7e-04  gap=+26.8%
+  N=10 #5   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+24.5%
+  N=15 #5   gnn_ae       lv=2.35 ls=1.43 lc=2.33 ds=9.3e-05  gap=+20.0%
+  N=15 #5   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+11.4%
+  N=20 #5   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+29.1%
+  N=20 #5   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+25.0%
+  N=10 #6   gnn_ae       lv=5.59 ls=2.27 lc=2.56 ds=1.3e-04  gap=+31.2%
+  N=10 #6   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+23.5%
+  N=15 #6   gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=+12.5%
+  N=15 #6   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+8.9%
+  N=20 #6   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+44.4%
+  N=20 #6   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+32.5%
+  N=10 #7   gnn_ae       lv=8.83 ls=4.00 lc=0.11 ds=6.6e-04  gap=+10.8%
+  N=10 #7   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+20.5%
+  N=15 #7   gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=+11.1%
+  N=15 #7   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+18.8%
+  N=20 #7   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+46.7%
+  N=20 #7   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+40.6%
+  N=10 #8   gnn_ae       lv=2.05 ls=2.01 lc=3.00 ds=8.5e-05  gap=+8.9%
+  N=10 #8   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+18.1%
+  N=15 #8   gnn_ae       lv=2.14 ls=2.73 lc=0.05 ds=4.7e-04  gap=+33.0%
+  N=15 #8   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+13.7%
+  N=20 #8   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+27.0%
+  N=20 #8   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+27.6%
+  N=10 #9   gnn_ae       lv=4.50 ls=1.33 lc=0.53 ds=5.9e-04  gap=+11.9%
+  N=10 #9   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+12.1%
+  N=15 #9   gnn_ae       lv=2.43 ls=3.58 lc=0.06 ds=5.0e-04  gap=+15.0%
+  N=15 #9   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+27.0%
+  N=20 #9   gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+30.0%
+  N=20 #9   static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+52.2%
+  N=10 #10  gnn_ae       lv=2.43 ls=3.58 lc=0.06 ds=5.0e-04  gap=+17.9%
+  N=10 #10  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+5.0%
+  N=15 #10  gnn_ae       lv=2.43 ls=3.58 lc=0.06 ds=5.0e-04  gap=+8.3%
+  N=15 #10  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+14.4%
+  N=20 #10  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+25.2%
+  N=20 #10  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+25.3%
+  N=10 #11  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+18.7%
+  N=10 #11  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+4.1%
+  N=15 #11  gnn_ae       lv=9.50 ls=2.90 lc=0.17 ds=1.0e-03  gap=+12.6%
+  N=15 #11  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+13.9%
+  N=20 #11  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+39.7%
+  N=20 #11  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+26.3%
+  N=10 #12  gnn_ae       lv=2.05 ls=2.01 lc=3.00 ds=8.5e-05  gap=+37.0%
+  N=10 #12  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+26.0%
+2026-12-14 06:28:08 [amplify:WARNING] SSL connection failed, retrying after sleep 1 second (1/3)
+  N=15 #12  gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=+3.1%
+  N=15 #12  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+14.3%
+  N=20 #12  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+32.0%
+  N=20 #12  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+20.1%
+  N=10 #13  gnn_ae       lv=4.28 ls=1.19 lc=0.60 ds=5.8e-04  gap=+0.5%
+  N=10 #13  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+0.5%
+  N=15 #13  gnn_ae       lv=2.43 ls=3.58 lc=0.06 ds=5.0e-04  gap=+9.7%
+  N=15 #13  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+10.3%
+  N=20 #13  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+35.1%
+  N=20 #13  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+14.2%
+  N=10 #14  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+18.4%
+  N=10 #14  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+18.4%
+  N=15 #14  gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=-
+  N=15 #14  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+11.5%
+  N=20 #14  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+36.4%
+  N=20 #14  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+32.8%
+  N=10 #15  gnn_ae       lv=2.75 ls=1.96 lc=2.32 ds=1.0e-04  gap=+26.1%
+  N=10 #15  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+43.0%
+  N=15 #15  gnn_ae       lv=2.36 ls=2.67 lc=0.06 ds=6.7e-04  gap=-
+  N=15 #15  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+9.0%
+  N=20 #15  gnn_ae       lv=2.38 ls=3.14 lc=0.05 ds=2.9e-04  gap=+19.7%
+  N=20 #15  static_best  lv=2.52 ls=2.73 lc=0.05 ds=4.4e-04  gap=+27.1%
+
+N=10
+  config                    jobs  feasible raw-feas  gap|feas %   gap|pen %
+  gnn_ae (AE-trained)         16    16/16    15/16        15.72        15.7
+  static_best (AE labels)     16    16/16    16/16        15.11        15.1
+  gnn_rl (SQA-trained)        16    14/16    14/16        13.86        24.6
+  aggressive                  16    16/16    16/16        14.10        14.1
+  balanced                    16    16/16    16/16        17.53        17.5
+  new_best                    16     3/16     3/16        13.52        83.8
+  gnn_ae vs static_best (AE labels)  n=16  mean diff  +0.62 pp  95% CI [ -3.28,  +4.59]  better/worse 6/8  sign-test p=0.791
+  gnn_ae vs aggressive               n=16  mean diff  +1.62 pp  95% CI [ -1.46,  +4.42]  better/worse 8/8  sign-test p=1.000
+  gnn_ae vs balanced                 n=16  mean diff  -1.81 pp  95% CI [ -5.25,  +2.57]  better/worse 12/4  sign-test p=0.077
+  gnn_ae vs gnn_rl (SQA-trained)     n=14  mean diff  +0.86 pp  95% CI [ -2.68,  +4.44]  better/worse 5/9  sign-test p=0.424
+
+N=15
+  config                    jobs  feasible raw-feas  gap|feas %   gap|pen %
+  gnn_ae (AE-trained)         16    14/16    12/16        15.30        25.9
+  static_best (AE labels)     16    16/16    12/16        15.69        15.7
+  gnn_rl (SQA-trained)        16     0/16     0/16          nan       100.0
+  aggressive                  15    15/15    10/15        19.66        19.7
+  balanced                    16    16/16    15/16        24.38        24.4
+  new_best                    16     0/16     0/16          nan       100.0
+  gnn_ae vs static_best (AE labels)  n=14  mean diff  -1.17 pp  95% CI [ -5.22,  +3.35]  better/worse 9/5  sign-test p=0.424
+  gnn_ae vs aggressive               n=13  mean diff  -5.92 pp  95% CI [ -9.82,  -1.71]  better/worse 10/3  sign-test p=0.092
+  gnn_ae vs balanced                 n=14  mean diff  -8.90 pp  95% CI [-14.53,  -3.54]  better/worse 11/3  sign-test p=0.057
+  gnn_ae vs gnn_rl (SQA-trained)     no common instances
+
+N=20   (training coverage at N=20: the 8 New York instances only)
+  config                    jobs  feasible raw-feas  gap|feas %   gap|pen %
+  gnn_ae (AE-trained)         16    16/16    14/16        33.13        33.1
+  static_best (AE labels)     16    16/16    14/16        28.70        28.7
+  gnn_rl (SQA-trained)        16     0/16     0/16          nan       100.0
+  aggressive                  16    16/16    13/16        35.06        35.1
+  balanced                    16    16/16    14/16        44.87        44.9
+  new_best                    16     0/16     0/16          nan       100.0
+  gnn_ae vs static_best (AE labels)  n=16  mean diff  +4.43 pp  95% CI [ -0.42,  +9.17]  better/worse 5/11  sign-test p=0.210
+  gnn_ae vs aggressive               n=16  mean diff  -1.93 pp  95% CI [ -6.76,  +3.36]  better/worse 8/8  sign-test p=1.000
+  gnn_ae vs balanced                 n=16  mean diff -11.74 pp  95% CI [-19.67,  -4.65]  better/worse 12/4  sign-test p=0.077
+  gnn_ae vs gnn_rl (SQA-trained)     no common instances
+
+gap|feas = mean gap to OR-Tools over jobs with a feasible repaired answer; gap|pen = infeasible jobs counted as 100 pp.  Negative paired diff = gnn_ae is better.

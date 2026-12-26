@@ -1,0 +1,21 @@
+Stage 1: mean gap to best known (%) after T seconds in total; '-' = not every instance has a solution yet
+  N=30 ae       n=8  T=11:  0.09  T=15:  0.09  T=20:  0.09  T=30:  0.09  T=60:  0.09
+  N=30 sqbm     n=8  T=11:  0.72  T=15:  0.66  T=20:  0.66  T=30:  0.66  T=60:  0.66
+  N=30 savings  n=8  T=11:  0.28  T=15:  0.25  T=20:  0.16  T=30:  0.03  T=60:  0.02
+  N=30 random   n=8  T=11:  0.18  T=15:  0.18  T=20:  0.18  T=30:  0.03  T=60:  0.02
+  N=50 ae       n=8  T=11:  2.50  T=15:  1.53  T=20:  1.49  T=30:  1.49  T=60:  1.49
+  N=50 sqbm     n=8  T=11:  1.62  T=15:  1.40  T=20:  0.68  T=30:  0.61  T=60:  0.61
+  N=50 savings  n=8  T=11:  0.81  T=15:  0.77  T=20:  0.71  T=30:  0.57  T=60:  0.37
+  N=50 random   n=8  T=11:  1.29  T=15:  1.19  T=20:  1.10  T=30:  0.94  T=60:  0.58
+  N=70 ae       n=8  T=11:  3.26  T=15:  2.44  T=20:  2.35  T=30:  2.14  T=60:  2.14
+  N=70 sqbm     n=8  T=11:  2.46  T=15:  1.87  T=20:  1.84  T=30:  1.84  T=60:  1.84
+  N=70 savings  n=8  T=11:  1.81  T=15:  1.65  T=20:  1.53  T=30:  1.39  T=60:  1.14
+  N=70 random   n=8  T=11:  2.60  T=15:  2.08  T=20:  1.74  T=30:  1.62  T=60:  1.34
+
+Stage 2: gap (%) to the best value any method found on the instance
+  N=50 lam=0.5  n=24  LNS short 0.50  LNS ref 0.23  highs_short solved 24/24 gap 0.22  highs_long solved 24/24 gap 0.00
+  N=50 lam=2    n=24  LNS short 1.32  LNS ref 0.71  highs_short solved 24/24 gap 0.86  highs_long solved 24/24 gap 0.00
+  N=50 lam=8    n=24  LNS short 3.28  LNS ref 2.82  highs_short solved 23/24 gap 1.06  highs_long solved 24/24 gap 0.00
+  N=70 lam=0.5  n=24  LNS short 1.02  LNS ref 0.80  highs_short solved 6/24 gap 11.63  highs_long solved 24/24 gap 0.03
+  N=70 lam=2    n=24  LNS short 3.44  LNS ref 2.26  highs_short solved 2/24 gap 15.78  highs_long solved 24/24 gap 0.24
+  N=70 lam=8    n=24  LNS short 5.54  LNS ref 3.98  highs_short solved 0/24 gap -  highs_long solved 24/24 gap 0.27

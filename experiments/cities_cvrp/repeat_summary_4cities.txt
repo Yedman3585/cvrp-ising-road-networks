@@ -1,0 +1,22 @@
+AE (Constraint, 10 s): runs per instance and spread; cities: almaty, london, newyork, tokyo
+
+N=30: 64 instances x 5 runs (320/320 feasible)
+  mean gap of each run over instances: run 0: 0.45, run 1: 0.45, run 2: 0.46, run 3: 0.60, run 4: 0.52
+  per-instance mean over runs: 0.50 [0.38, 0.62]   best of 5: 0.13 [0.06, 0.21]   OR-Tools single run: 0.22
+  within-instance SD of a run's gap: 0.47 pp; SD of instance means: 0.49 pp; instances with identical lengths in all runs: 0/64
+
+N=50: 64 instances x 5 runs (320/320 feasible)
+  mean gap of each run over instances: run 0: 4.57, run 1: 4.67, run 2: 4.88, run 3: 4.70, run 4: 4.85
+  per-instance mean over runs: 4.73 [4.46, 5.01]   best of 5: 3.16 [2.87, 3.44]   OR-Tools single run: 1.92
+  within-instance SD of a run's gap: 1.42 pp; SD of instance means: 1.15 pp; instances with identical lengths in all runs: 0/64
+
+AE minus OR-Tools (single run), percentage points; negative = AE better; instance = unit of replication:
+  N AE statistic       n           mean [95% CI]  better/equal/worse       p  p (Holm)
+ 30 mean of runs      64    +0.27 [+0.17, +0.39]              6/0/58   0.000     0.000
+ 30 best of 5 runs    64    -0.09 [-0.21, +0.01]            19/31/14   0.189     0.189
+ 30 run 0 only        64    +0.23 [+0.07, +0.39]             9/16/39   0.000     0.001
+ 50 mean of runs      64    +2.81 [+2.45, +3.18]              1/0/63   0.000     0.000
+ 50 best of 5 runs    64    +1.24 [+0.82, +1.64]             13/0/51   0.000     0.000
+ 50 run 0 only        64    +2.65 [+2.20, +3.11]              3/0/61   0.000     0.000
+'best of runs' spends several times the solver time of the OR-Tools run: it shows what repeats could buy, not an equal-time comparison.
+tables: experiments/cities_cvrp/ae_repeats_summary.csv experiments/cities_cvrp/ae_repeats_per_run.csv

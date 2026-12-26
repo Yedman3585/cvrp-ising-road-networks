@@ -1,0 +1,20 @@
+{
+  "graph": "city_graph_data/london_center_4km.graphml",
+  "depot": "25544120",
+  "sizes": [
+    20,
+    30,
+    50,
+    70
+  ],
+  "instances_per_size": 16,
+  "vehicle_capacity": 60,
+  "seed": 61261208,
+  "seed_offset": 0,
+  "datasets": {
+    "20": "_gencheck/london4km_gen/N20.json",
+    "30": "_gencheck/london4km_gen/N30.json",
+    "50": "_gencheck/london4km_gen/N50.json",
+    "70": "_gencheck/london4km_gen/N70.json"
+  }
+}

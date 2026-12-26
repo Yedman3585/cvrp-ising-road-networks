@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# access keys and anything that looks like one: never commit
+secret_keys/
+*.key
+*.pem
+*token*
+*secret*
+
+# large model checkpoints other than the one shipped in experiments/ae_retrain/
+*.pt
+!experiments/ae_retrain/gnn_ae.pt

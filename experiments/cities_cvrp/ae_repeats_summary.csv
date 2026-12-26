@@ -1,0 +1,3 @@
+N,instances,runs,feasible_runs,mean_gap_run0,mean_gap_mean_of_runs,ci_lo,ci_hi,mean_gap_best_of_runs,within_instance_sd_pp,between_instance_sd_pp,identical_instances,ortools_mean_gap
+30,64,5,320,0.449,0.496,0.383,0.622,0.127,0.468,0.491,0,0.221
+50,64,5,320,4.571,4.735,4.458,5.009,3.156,1.418,1.146,0,1.921

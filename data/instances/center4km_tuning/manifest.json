@@ -1,0 +1,15 @@
+{
+  "graph": "almaty_graph_data/almaty_center_4km.graphml",
+  "depot": "290056952",
+  "sizes": [
+    30,
+    50
+  ],
+  "instances_per_size": 4,
+  "vehicle_capacity": 60,
+  "seed": 41261129,
+  "datasets": {
+    "30": "data/instances/center4km_tuning/N30.json",
+    "50": "data/instances/center4km_tuning/N50.json"
+  }
+}

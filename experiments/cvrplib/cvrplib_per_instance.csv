@@ -1,0 +1,6 @@
+instance,N,K,optimum,T,Amplify AE,SQBM+,OR-Tools,"HGS, same time",HGS 15 s,"HGS 15 s, T stops",AE raw feasible,SQBM+ raw feasible
+E-n13-k4,12,4,247.0,4,0.0,11.741,0.0,0.0,0.0,0.0,True,False
+P-n16-k8,15,8,450.0,4,0.0,,0.0,0.0,0.0,0.0,True,False
+E-n22-k4,21,4,375.0,8,0.0,0.0,0.0,0.0,0.0,0.0,True,True
+B-n31-k5,30,5,672.0,9,1.637,0.0,0.0,0.0,0.0,0.0,True,True
+A-n32-k5,31,5,784.0,9,3.954,1.148,0.0,0.0,0.0,0.255,True,True

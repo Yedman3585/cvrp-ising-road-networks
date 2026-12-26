@@ -1,0 +1,13 @@
+N,a,b,n,better,equal,worse,median_diff,p,p_holm
+30,savings 200 + annealer routes,savings 200 + equal number of extra savings,8,1,6,1,0.0,1.0,1.0
+30,ae 10s + sqbm 10s,"savings, as many as ae+sqbm",8,2,4,2,0.0,0.625,1.0
+30,ae 10s + sqbm 10s,savings 200,8,2,5,1,0.0,1.0,1.0
+50,savings 200 + annealer routes,savings 200 + equal number of extra savings,8,1,6,1,0.0,1.0,1.0
+50,ae 10s + sqbm 10s,"savings, as many as ae+sqbm",8,2,0,6,0.4355227500646875,0.0546875,0.3828125
+50,ae 10s + sqbm 10s,savings 200,8,0,1,7,0.32867725484484467,0.015625,0.125
+70,savings 200 + annealer routes,savings 200 + equal number of extra savings,8,2,1,5,0.028741981374202953,0.296875,1.0
+70,ae 10s + sqbm 10s,"savings, as many as ae+sqbm",8,0,0,8,2.376282412671194,0.0078125,0.078125
+70,ae 10s + sqbm 10s,savings 200,8,0,0,8,2.3186850700031574,0.0078125,0.078125
+all,savings 200 + annealer routes,savings 200 + equal number of extra savings,24,4,13,7,0.0,0.1474609375,0.884765625
+all,ae 10s + sqbm 10s,"savings, as many as ae+sqbm",24,4,4,16,0.4355227500646875,0.0001678466796875,0.0018463134765625
+all,ae 10s + sqbm 10s,savings 200,24,2,6,16,0.40711017896182256,3.814697265625e-05,0.000457763671875

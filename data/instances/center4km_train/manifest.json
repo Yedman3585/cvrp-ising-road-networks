@@ -1,0 +1,13 @@
+{
+  "graph": "almaty_graph_data/almaty_center_4km.graphml",
+  "depot": "290056952",
+  "sizes": [
+    70
+  ],
+  "instances_per_size": 200,
+  "vehicle_capacity": 60,
+  "seed": 41261208,
+  "datasets": {
+    "70": "data/instances/center4km_train/N70.json"
+  }
+}

@@ -1,0 +1,7 @@
+method,instances,feasible,at_optimum,mean_gap_pct,ci_lo,ci_hi,median_gap_pct,max_gap_pct
+Amplify AE,5,5,3,1.118,0.0,2.7,0.0,3.954
+SQBM+,5,4,2,3.222,0.0,8.806,0.574,11.741
+OR-Tools,5,5,5,0.0,0.0,0.0,0.0,0.0
+"HGS, same time",5,5,5,0.0,0.0,0.0,0.0,0.0
+HGS 15 s,5,5,5,0.0,0.0,0.0,0.0,0.0
+"HGS 15 s, T stops",5,5,4,0.051,0.0,0.153,0.0,0.255

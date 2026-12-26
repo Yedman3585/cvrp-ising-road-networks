@@ -1,0 +1,9 @@
+block,log,records
+"AE/SQBM+ probe, N=10",20261205_184823.jsonl,8
+"AE/SQBM+ full run, N=10/15/20",20261205_191712.jsonl,96
+scaling tuning (SQBM+ weights),scaling/tuning.jsonl,36
+scaling test 2 s,scaling/scaling_2000ms.jsonl,48
+scaling test 10 s,scaling/scaling_10000ms.jsonl,48
+selection tuning (SQBM+ weight),selection/tuning.jsonl,16
+"selection test: AE, SQBM+, SA",selection/cloud.jsonl,50
+"selection classical (HiGHS, LNS)",selection/classical.jsonl,64

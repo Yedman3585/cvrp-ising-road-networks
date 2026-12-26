@@ -1,0 +1,15 @@
+{
+  "graph": "city_graph_data/newyork_center_4km.graphml",
+  "depot": "42433604",
+  "sizes": [
+    50,
+    70
+  ],
+  "instances_per_size": 24,
+  "vehicle_capacity": 60,
+  "seed": 51261208,
+  "datasets": {
+    "50": "data/instances/newyork4km_confirm/N50.json",
+    "70": "data/instances/newyork4km_confirm/N70.json"
+  }
+}

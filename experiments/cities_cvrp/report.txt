@@ -1,0 +1,40 @@
+
+Gap to the best known HGS length, %, 10 s per solver; cities pooled: london, newyork, tokyo
+  N method           inst  feas at best         mean gap [95% CI]  median     max
+ 20 Amplify AE         48    48      43         0.02 [0.00, 0.05]    0.00    0.50
+ 20 SQBM+              48    45      10         3.13 [1.87, 4.67]    1.17   23.36
+ 20 OR-Tools           48    48      48         0.00 [0.00, 0.00]    0.00    0.00
+ 20 HGS, same time     48    48      48         0.00 [0.00, 0.00]    0.00    0.00
+ 30 Amplify AE         48    48      15         0.46 [0.29, 0.65]    0.16    2.51
+ 30 SQBM+              48    48       1         2.21 [1.72, 2.74]    1.58    8.75
+ 30 OR-Tools           48    48      31         0.21 [0.10, 0.33]    0.00    1.66
+ 30 HGS, same time     48    48      48         0.00 [0.00, 0.00]    0.00    0.00
+ 50 Amplify AE         48    48       0         4.89 [4.48, 5.34]    4.91   10.03
+ 50 SQBM+              48    48       0         6.87 [6.36, 7.38]    6.63   11.56
+ 50 OR-Tools           48    48       3         2.26 [1.88, 2.63]    2.23    5.30
+ 50 HGS, same time     48    48      45         0.00 [0.00, 0.01]    0.00    0.12
+
+By city (mean gap %, feasible/instances):
+city       N          Amplify AE               SQBM+            OR-Tools      HGS, same time
+london    20        0.04 (16/16)        3.06 (16/16)        0.00 (16/16)        0.00 (16/16)
+london    30        0.53 (16/16)        1.69 (16/16)        0.21 (16/16)        0.00 (16/16)
+london    50        4.36 (16/16)        6.79 (16/16)        2.12 (16/16)        0.01 (16/16)
+newyork   20        0.02 (16/16)        3.55 (16/16)        0.00 (16/16)        0.00 (16/16)
+newyork   30        0.57 (16/16)        2.35 (16/16)        0.22 (16/16)        0.00 (16/16)
+newyork   50        5.92 (16/16)        7.04 (16/16)        2.28 (16/16)        0.01 (16/16)
+tokyo     20        0.00 (16/16)        2.71 (13/16)        0.00 (16/16)        0.00 (16/16)
+tokyo     30        0.29 (16/16)        2.58 (16/16)        0.20 (16/16)        0.00 (16/16)
+tokyo     50        4.41 (16/16)        6.77 (16/16)        2.38 (16/16)        0.00 (16/16)
+
+Paired differences in gap, percentage points (first minus second; negative = first better), pairs where both are feasible:
+  N first       second       n           mean [95% CI]  better/equal/worse       p  p (Holm)
+ 20 Amplify AE  OR-Tools    48    +0.02 [+0.00, +0.05]              5/35/8   0.099     0.099
+ 20 SQBM+       OR-Tools    45    +3.13 [+1.86, +4.65]              2/7/36   0.000     0.000
+ 20 Amplify AE  SQBM+       45    -3.11 [-4.64, -1.84]             35/10/0   0.000     0.000
+ 30 Amplify AE  OR-Tools    48    +0.25 [+0.09, +0.43]             8/12/28   0.001     0.003
+ 30 SQBM+       OR-Tools    48    +2.00 [+1.53, +2.52]              0/1/47   0.000     0.000
+ 30 Amplify AE  SQBM+       48    -1.75 [-2.26, -1.28]              43/1/4   0.000     0.000
+ 50 Amplify AE  OR-Tools    48    +2.63 [+2.08, +3.18]              3/0/45   0.000     0.000
+ 50 SQBM+       OR-Tools    48    +4.60 [+4.06, +5.13]              0/0/48   0.000     0.000
+ 50 Amplify AE  SQBM+       48    -1.97 [-2.53, -1.43]              40/0/8   0.000     0.000
+Holm correction over all 9 tests of this table; instance = unit of replication (one run per instance and solver).

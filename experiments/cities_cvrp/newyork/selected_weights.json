@@ -1,0 +1,90 @@
+{
+  "weight": 0.25,
+  "capacity_weight": 0.05,
+  "ranking": [
+    {
+      "weight": 0.25,
+      "capacity_weight": 0.05,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 6.1340102204371085
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.05,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 6.225256089793985
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.05,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 6.298044380138795
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.1,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 6.373900070760058
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.25,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 7.60537841508917
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.1,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 8.625132682253556
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.25,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 9.735823908834696
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 12.672661302449463
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 13.039006259087515
+    },
+    {
+      "weight": 0.25,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 24.105378446355296
+    },
+    {
+      "weight": 0.25,
+      "capacity_weight": 0.25,
+      "feasible": 3,
+      "jobs": 4,
+      "mean_gap_pct": 8.945074392056044
+    },
+    {
+      "weight": 0.25,
+      "capacity_weight": 0.1,
+      "feasible": 3,
+      "jobs": 4,
+      "mean_gap_pct": 10.107600235226476
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "weight": 0.5,
+  "capacity_weight": 0.1,
+  "ranking": [
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.1,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 3.269913662488211
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.1,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 4.591776901838057
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 8.200476505305826
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 10.109748483288017
+    },
+    {
+      "weight": 2.0,
+      "capacity_weight": 0.1,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 10.27227313879029
+    },
+    {
+      "weight": 2.0,
+      "capacity_weight": 0.5,
+      "feasible": 4,
+      "jobs": 4,
+      "mean_gap_pct": 15.373693882815193
+    },
+    {
+      "weight": 2.0,
+      "capacity_weight": 2.0,
+      "feasible": 2,
+      "jobs": 4,
+      "mean_gap_pct": 23.148680402775447
+    },
+    {
+      "weight": 1.0,
+      "capacity_weight": 2.0,
+      "feasible": 2,
+      "jobs": 4,
+      "mean_gap_pct": 51.53277407211661
+    },
+    {
+      "weight": 0.5,
+      "capacity_weight": 2.0,
+      "feasible": 1,
+      "jobs": 4,
+      "mean_gap_pct": 100.07857676973325
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "graph": "city_graph_data/tokyo_center_4km.graphml",
+  "depot": "499185472",
+  "sizes": [
+    10,
+    15,
+    20
+  ],
+  "instances_per_size": 16,
+  "vehicle_capacity": 60,
+  "seed": 71261208,
+  "seed_offset": 200,
+  "datasets": {
+    "10": "data/instances/tokyo4km_holdout/N10.json",
+    "15": "data/instances/tokyo4km_holdout/N15.json",
+    "20": "data/instances/tokyo4km_holdout/N20.json"
+  }
+}
