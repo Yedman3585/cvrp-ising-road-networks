@@ -430,7 +430,7 @@ If you use this code, the instances or the results, please cite the manuscript (
 ```bibtex
 @unpublished{mussabayev2026cvrpising,
   title  = {Quantum-inspired annealers versus classical heuristics for capacitated vehicle routing on real road networks: a controlled benchmark},
-  author = {Mussabayev, Yedige and Bykov, Artem and Lavrov, Evgeniy and Yermekova, Diana},
+  author = {Mussabayev Yedige, Artem Bykov, Evgeniy Lavrov and Diana Yermekova},
   year   = {2026},
   note   = {Manuscript in preparation. Code and data: \url{https://github.com/Yedman3585/cvrp-ising-road-networks}}
 }
