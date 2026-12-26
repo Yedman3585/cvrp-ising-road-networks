@@ -1,8 +1,8 @@
-# Capacitated vehicle routing on real city road networks: Ising machines against classical solvers
+# Quantum-inspired annealers versus classical heuristics for capacitated vehicle routing on real road networks: a controlled benchmark
 
 Code, instances and raw run logs for a controlled comparison of two cloud Ising machines (Fixstars Amplify AE and Toshiba SQBM+, accessed through the Amplify SDK) with classical vehicle-routing solvers (HGS via PyVRP, OR-Tools, ALNS, HiGHS) on capacitated vehicle routing problems (CVRP) built from OpenStreetMap road networks of four cities: Almaty (centre), New York, London and Tokyo. A graph neural network that predicts QUBO penalty weights is evaluated as well.
 
-> **Status.** Research code accompanying a manuscript in preparation (`TODO(author): add title, authors, journal/arXiv/DOI`). All results were obtained on classical hardware: no quantum processor (QPU) was used. AE is GPU-based annealing in the cloud, SQBM+ is a quantum-inspired simulated-bifurcation machine. We therefore write "Ising machines" or "quantum-inspired" and make no claim of quantum advantage.
+> **Status.** Research code accompanying a manuscript in preparation (Mussabayev, Bykov, Lavrov and Yermekova; see [Citation](#10-citation-and-contact)). All results were obtained on classical hardware: no quantum processor (QPU) was used. AE is GPU-based annealing in the cloud, SQBM+ is a quantum-inspired simulated-bifurcation machine. We therefore write "Ising machines" or "quantum-inspired" and make no claim of quantum advantage.
 
 ## Contents
 
@@ -425,6 +425,49 @@ Raw logs are the authority: every table in this README can be rebuilt from `expe
 
 ## 10. Citation and contact
 
-`TODO(author): citation of the manuscript and, once available, the archived version of this repository (Zenodo DOI).`
+If you use this code, the instances or the results, please cite the manuscript (currently in preparation; the entry will be updated with the journal reference and DOI once available):
+
+```bibtex
+@unpublished{mussabayev2026cvrpising,
+  title  = {Quantum-inspired annealers versus classical heuristics for capacitated vehicle routing on real road networks: a controlled benchmark},
+  author = {Mussabayev, Yedige and Bykov, Artem and Lavrov, Evgeniy and Yermekova, Diana},
+  year   = {2026},
+  note   = {Manuscript in preparation. Code and data: \url{https://github.com/Yedman3585/cvrp-ising-road-networks}}
+}
+```
+
+`TODO(author): add the archived version of this repository (Zenodo DOI) once it exists.`
+
+### Documentation of the solvers used
+
+```bibtex
+@misc{fixstarsamplifysdkdoc,
+  author       = {{Fixstars Amplify Corporation}},
+  title        = {{Fixstars Amplify SDK documentation}},
+  howpublished = {\url{https://amplify.fixstars.com/en/docs/amplify/v1/}},
+  year         = {2024},
+  note         = {[Accessed: 7-March-2024]}
+}
+
+@misc{fixstarsamplifyaedoc,
+  author       = {{Fixstars Amplify Corporation}},
+  title        = {{API Reference - Fixstars Amplify Annealing Engine}},
+  howpublished = {\url{https://amplify.fixstars.com/en/docs/amplify/v1/amplify_ae.html}},
+  year         = {2025},
+  note         = {[Accessed: 30-September-2025]}
+}
+
+@misc{fixstarsamplify,
+  author       = {{Fixstars Amplify Corporation}},
+  title        = {{Fixstars Amplify}},
+  howpublished = {\url{https://amplify.fixstars.com/en/}},
+  year         = {2020},
+  note         = {[Accessed: 7-March-2024]}
+}
+```
+
+`TODO(author): add the reference for Toshiba SQBM+ (the solver is accessed through the Amplify SDK).`
+
+### Contact
 
 `TODO(author): contact e-mail and affiliations.`
