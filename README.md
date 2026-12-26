@@ -2,7 +2,7 @@
 
 Code, instances and raw run logs for a controlled comparison of two cloud Ising machines (Fixstars Amplify AE and Toshiba SQBM+, accessed through the Amplify SDK) with classical vehicle-routing solvers (HGS via PyVRP, OR-Tools, ALNS, HiGHS) on capacitated vehicle routing problems (CVRP) built from OpenStreetMap road networks of four cities: Almaty (centre), New York, London and Tokyo. A graph neural network that predicts QUBO penalty weights is evaluated as well.
 
-> **Status.** Research code accompanying a manuscript in preparation (Mussabayev, Bykov, Lavrov and Yermekova; see [Citation](#10-citation-and-contact)). All results were obtained on classical hardware: no quantum processor (QPU) was used. AE is GPU-based annealing in the cloud, SQBM+ is a quantum-inspired simulated-bifurcation machine. We therefore write "Ising machines" or "quantum-inspired" and make no claim of quantum advantage.
+
 
 ## Contents
 
